@@ -1,2 +1,2 @@
 # Number_plate_detection
-A real-time vehicle number plate detection and recognition system using Python, OpenCV, and Tesseract OCR. It detects number plates from live webcam video using a Haar Cascade classifier and extracts alphanumeric characters via OCR.
+This project implements a real-time vehicle number plate detection and recognition system using Python, OpenCV, and Tesseract OCR. The system captures live video from a webcam, detects vehicle number plates using a Haar Cascade classifier, and extracts the alphanumeric characters from the detected plates using Optical Character Recognition (OCR).
